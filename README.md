@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VFAvatar: Feed-Forward 3D Avatar Reconstruction from Casual Image Collections
 
 This repository contains the official implementation of **VFAvatar**, a feed-forward framework for reconstructing animatable 3D digital humans from casual image collections.
