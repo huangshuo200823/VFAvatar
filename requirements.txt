@@ -1,0 +1,36 @@
+torch==2.3.1+cu118
+torchvision==0.18.1+cu118
+torchaudio==2.3.1+cu118
+accelerate==1.11.0
+einops==0.8.1
+numpy==2.2.6
+pillow==11.0.0
+huggingface-hub==0.36.0
+safetensors==0.5.3
+diffusers==0.34.0
+omegaconf==2.3.0
+jaxtyping==0.3.3
+kornia==0.8.1
+matplotlib==3.10.3
+scipy==1.15.3
+imageio==2.37.0
+requests==2.32.3
+opencv-python==4.11.0.86
+opencv-python-headless==4.12.0.88
+basicsr==1.4.2
+gfpgan==1.3.8
+gsplat==1.5.3
+lpips==0.1.4
+plyfile==1.1.2
+pygltflib==1.16.5
+PyYAML==6.0.2
+smplx==0.1.28
+chumpy @ git+https://github.com/mattloper/chumpy.git@580566eafc9ac68b2614b64d6f7aaa84eebb70da
+taming-transformers-rom1504==0.0.6
+-e git+https://github.com/ashawkey/diff-gaussian-rasterization.git@8829d14f814fccdaf840b7b0f3021a616583c0a1#egg=diff_gaussian_rasterization
+-e git+https://gitlab.inria.fr/bkerbl/simple-knn.git@44f764299fa305faf6ec5ebd99939e0508331503#egg=simple_knn
+-e git+https://github.com/facebookresearch/pytorch3d.git@fc6a6b895185a502c4064fc5ea7ecb760fd1a0d6#egg=pytorch3d
+-e git+https://github.com/facebookresearch/sapiens.git@08dce797f7b40f5b41388f518cac85535c3f5d13#egg=sapiens_cv&subdirectory=cv
+-e git+https://github.com/facebookresearch/sapiens.git@08dce797f7b40f5b41388f518cac85535c3f5d13#egg=sapiens_engine&subdirectory=engine
+-e git+https://github.com/facebookresearch/sapiens.git@08dce797f7b40f5b41388f518cac85535c3f5d13#egg=sapiens_pretrain&subdirectory=pretrain
+-e git+https://github.com/facebookresearch/sapiens.git@08dce797f7b40f5b41388f518cac85535c3f5d13#egg=sapiens_seg&subdirectory=seg
