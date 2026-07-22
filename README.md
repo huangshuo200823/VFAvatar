@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # VFAvatar: Feed-Forward 3D Avatar Reconstruction from Casual Image Collections
 
 This repository contains the official implementation of **VFAvatar**, a feed-forward framework for reconstructing animatable 3D digital humans from casual image collections.
@@ -18,6 +17,13 @@ This repository contains the official implementation of **VFAvatar**, a feed-for
 │   └── readme.md       # Detailed training documentation
 └── requirements.txt    # Python dependencies
 ```
+
+## To-Do List
+- [x] Inference Code
+- [x] Checkpoints
+- [x] Training Code
+- [ ] Data Process Code
+- [ ] PuzzleIOI bench results
 
 ## Quick Start
 
