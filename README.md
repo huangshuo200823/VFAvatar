@@ -21,7 +21,7 @@ This repository contains the official implementation of **VFAvatar**, a feed-for
 
 ## Quick Start
 
-### 1. Inference (Pre-trained Models)
+### 1. Inference (Pre-trained Models: [download here](https://drive.google.com/file/d/18ITE4nXa0eYQqZueqnnzcLJQyNhhyHW7/view?usp=sharing))
 
 To reconstruct 3D avatars using our pre-trained models:
 
